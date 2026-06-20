@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francesca Lewis</title>
+<meta name="description" content="Personal website of Francesca Lewis — about, projects, and resume.">
+<link rel="canonical" href="https://francescablewis.com/">
+
+<!-- Open Graph / link preview tags -->
+<meta property="og:title" content="Francesca Lewis">
+<meta property="og:description" content="Personal website of Francesca Lewis.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://francescablewis.com/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #FAFAF8;
+    --ink: #1C1C1A;
+    --ink-soft: #565650;
+    --accent: #1F3A5F;
+    --rule: #E2E0DA;
+    --max-width: 760px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2 {
+    font-family: 'Newsreader', Georgia, serif;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 0;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+
+  a:hover, a:focus-visible {
+    border-bottom-color: var(--accent);
+  }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .wrap {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header {
+    padding: 80px 0 48px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.2rem);
+    letter-spacing: -0.01em;
+  }
+
+  .tagline {
+    margin-top: 10px;
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+  }
+
+  nav {
+    margin-top: 28px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+  }
+
+  nav a:hover, nav a:focus-visible {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 24px;
+  }
+
+  section:last-of-type {
+    border-bottom: none;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+  }
+
+  .placeholder {
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+
+  .project-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .project-list li {
+    padding: 14px 0;
+    border-top: 1px solid var(--rule);
+    color: var(--ink-soft);
+  }
+
+  .project-list li:first-child {
+    border-top: none;
+  }
+
+  footer {
+    padding: 40px 0 80px;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 480px) {
+    header { padding: 56px 0 36px; }
+    section { padding: 40px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <h1>Francesca Lewis</h1>
+    <p class="tagline">This site is a work in progress — more to come soon.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="placeholder">Bio coming soon.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="project-list">
+      <li class="placeholder">Project details coming soon.</li>
+    </ul>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <p class="placeholder">Resume coming soon.</p>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> Francesca Lewis
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
